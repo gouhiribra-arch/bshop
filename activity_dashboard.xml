@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <GridLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:columnCount="2"
+        android:padding="16dp">
+
+        <Button android:id="@+id/btnSales" android:layout_columnWeight="1" android:layout_width="0dp" android:layout_margin="4dp" android:text="مبيعات جديدة"/>
+        <Button android:id="@+id/btnProducts" android:layout_columnWeight="1" android:layout_width="0dp" android:layout_margin="4dp" android:text="المنتجات"/>
+        <Button android:id="@+id/btnCategories" android:layout_columnWeight="1" android:layout_width="0dp" android:layout_margin="4dp" android:text="الفئات"/>
+        <Button android:id="@+id/btnPurchases" android:layout_columnWeight="1" android:layout_width="0dp" android:layout_margin="4dp" android:text="المشتريات"/>
+        <Button android:id="@+id/btnCustomers" android:layout_columnWeight="1" android:layout_width="0dp" android:layout_margin="4dp" android:text="العملاء"/>
+        <Button android:id="@+id/btnSuppliers" android:layout_columnWeight="1" android:layout_width="0dp" android:layout_margin="4dp" android:text="الموردين"/>
+        <Button android:id="@+id/btnExpenses" android:layout_columnWeight="1" android:layout_width="0dp" android:layout_margin="4dp" android:text="المصروفات"/>
+        <Button android:id="@+id/btnReports" android:layout_columnWeight="1" android:layout_width="0dp" android:layout_margin="4dp" android:text="التقارير"/>
+        <Button android:id="@+id/btnSearch" android:layout_columnWeight="1" android:layout_width="0dp" android:layout_margin="4dp" android:text="بحث شامل"/>
+        <Button android:id="@+id/btnSettings" android:layout_columnWeight="1" android:layout_width="0dp" android:layout_margin="4dp" android:text="الإعدادات"/>
+    </GridLayout>
+</ScrollView>

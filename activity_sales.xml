@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:padding="8dp">
+
+        <EditText android:id="@+id/etBarcodeInput" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:hint="امسح أو أدخل الباركود"/>
+        <Button android:id="@+id/btnScan" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="مسح"/>
+    </LinearLayout>
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/recyclerCart"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"/>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="12dp"
+        android:background="#F5F5F5">
+
+        <TextView android:id="@+id/tvSubtotal" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="الإجمالي الفرعي: 0.00"/>
+
+        <EditText android:id="@+id/etDiscount" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="الخصم" android:inputType="numberDecimal"/>
+
+        <TextView android:id="@+id/tvTotal" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="الإجمالي: 0.00" android:textStyle="bold" android:textSize="18sp"/>
+
+        <EditText android:id="@+id/etAmountPaid" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="المبلغ المدفوع" android:inputType="numberDecimal"/>
+
+        <Button android:id="@+id/btnCheckout" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="إتمام البيع" android:layout_marginTop="8dp"/>
+    </LinearLayout>
+</LinearLayout>
